@@ -1,0 +1,35 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-trace-comparison-for-actionable-diagnostics-and-improvement-of
+type: papers
+title: Trace Comparison for Actionable Diagnostics and Improvement of Agentic Systems
+url: https://arxiv.org/abs/2612.04118v1
+authors:
+- Sergey Zeltyn
+- Iftach Shoham
+- Dany Moshkovich
+- Ido Levy
+- Inna Skarbovsky
+- Roy Abitbol
+- Segev Shlomov
+venue: arXiv
+year: 2026
+summary: Comparison analytics method that traces successful and failed agent runs component by component
+  to localize the earliest behavioral departure and surface recurring failure patterns for developer remediation.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+open_problems:
+- observability-attribution
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Direct contribution to observation and diagnostics of agentic systems with a concrete implementation
+    and evaluation on production use cases.
+status: draft
