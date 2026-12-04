@@ -1,0 +1,32 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-compose-orchestrating-coding-agents-for-large-scale-multi
+type: papers
+title: 'Compose: Orchestrating Coding Agents for Large-Scale Multi-Repository Code Migrations'
+url: https://arxiv.org/abs/2612.06202v1
+authors:
+- Pantazis Deligiannis
+- Rahee Ghosh Peshawaria
+- Gabriela Martinez Sanchez
+- Galen Hunt
+venue: arXiv
+year: 2026
+summary: Centralized coordination system for multi-repository code migration agents using derived migration
+  contracts and multi-repository edit clustering for human review.
+harness_layer:
+- coordination
+sprs:
+- reliability
+- safety
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Direct contribution to multi-agent orchestration and workflow composition for large-scale
+    engineering tasks with rigorous cross-repository validation.
+status: draft
