@@ -1,0 +1,27 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-build-on-recall-query-reusable-just-in-time
+type: papers
+title: 'Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory'
+url: https://arxiv.org/abs/2612.21580v1
+authors:
+- Kuai Yu
+- Shengwen Liang
+venue: arXiv
+year: 2026
+summary: A just-in-time agent memory construction framework that lazily processes raw memory regions on
+  demand and reuses KV cache via a prefix-aligned pipeline to reduce on-device latency and token overhead.
+harness_layer:
+- memory
+sprs:
+- reliability
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Direct contribution to agent memory systems architecture, optimizing operational overhead
+    and latency for on-device deployment.
+status: draft
