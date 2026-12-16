@@ -1,0 +1,31 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-harness-matters-code-execution-versus-analytical-tools-for
+type: papers
+title: 'Harness Matters: Code Execution versus Analytical Tools for Agentic Root Cause Analysis'
+url: https://arxiv.org/abs/2612.24182v1
+authors:
+- Erik Johannes Husom
+- Arda Goknil
+- Merve Astekin
+- Hui Song
+venue: arXiv
+year: 2026
+summary: Empirical study comparing code-execution sandboxes versus structured analytical tools in the
+  agent harness for microservice root cause analysis.
+harness_layer:
+- tool-interface
+sprs:
+- reliability
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly evaluates how harness design and tool interface allocation impact agentic system
+    performance across multiple models and fault cases.
+status: draft

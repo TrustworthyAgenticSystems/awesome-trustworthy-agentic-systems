@@ -1,0 +1,31 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-defending-agents-against-indirect-prompt-injection-with-an
+type: papers
+title: Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy
+url: https://arxiv.org/abs/2612.23993v1
+authors:
+- Sanghyeok Park
+- Ik-hwan Kim
+- Soohyuk Jang
+- Gyeongtae Yoo
+- Wuhyeong Doh
+- Sungroh Yoon
+venue: arXiv
+year: 2026
+summary: AdapTax uses an adaptive taxonomy of discovered indirect prompt injection mechanisms to synthesize
+  robust defense prompts for tool-using agents.
+harness_layer:
+- tool-interface
+sprs:
+- security
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly addresses indirect prompt injection vulnerabilities at the tool interface using
+    a systematic defense-generation framework.
+status: draft
