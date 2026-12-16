@@ -1,0 +1,33 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-anchoropt-structured-runtime-optimization-in-agent-harnesses
+type: papers
+title: 'AnchorOpt: Structured Runtime Optimization in Agent Harnesses'
+url: https://arxiv.org/abs/2612.25069v1
+authors:
+- Wei Sun
+- Tenzin Gyaltsen
+- Ruofeng Liu
+- Linh Tran
+venue: arXiv
+year: 2026
+summary: AnchorOpt decomposes joint runtime control in agent harnesses into tractable local decisions,
+  optimizing intervention placement and error recovery policies within the execution loop.
+harness_layer:
+- execution-shell
+sprs:
+- reliability
+- security
+open_problems:
+- observability-attribution
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly targets execution-shell runtime optimization, control flow, and error recovery in
+    agent harnesses with empirical evaluation on standard agent environments.
+status: draft

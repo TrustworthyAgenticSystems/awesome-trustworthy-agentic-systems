@@ -1,0 +1,29 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-lossless-is-not-a-benchmark-score-an-occurrence
+type: papers
+title: 'Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory'
+url: https://arxiv.org/abs/2612.25039v1
+authors:
+- Andrew Ryan
+venue: arXiv
+year: 2026
+summary: Proposes an occurrence contract and storage audit framework for agent memory plugins to verify
+  message retention and storage integrity against host transcripts.
+harness_layer:
+- memory
+sprs:
+- reliability
+- privacy
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly addresses agent memory integrity, persistence correctness, and auditability in host-plugin
+    architectures.
+status: draft

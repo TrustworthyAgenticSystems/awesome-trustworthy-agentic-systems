@@ -1,0 +1,29 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-multi-agent-zero-trust-framework-for-cyber-attacks
+type: papers
+title: Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation
+url: https://arxiv.org/abs/2612.25038v1
+authors:
+- Shovan Roy
+- Lopamudra Praharaj
+- Maanak Gupta
+venue: arXiv
+year: 2026
+summary: Presents a multi-agent zero trust architecture for continuous telemetry monitoring and threat
+  mitigation, orchestrating specialized LLM agents via a central policy engine.
+harness_layer:
+- coordination
+sprs:
+- security
+- reliability
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly contributes to multi-agent coordination and runtime security enforcement for active
+    agentic sessions.
+status: draft
