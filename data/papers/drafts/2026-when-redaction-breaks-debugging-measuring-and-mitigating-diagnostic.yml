@@ -1,0 +1,32 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-when-redaction-breaks-debugging-measuring-and-mitigating-diagnostic
+type: papers
+title: 'When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent
+  Traces'
+url: https://arxiv.org/abs/2612.23685v1
+authors:
+- Chaitanya Anne
+- Deepthi Sai Anantaneni
+- Satya Chalavadi
+venue: arXiv
+year: 2026
+summary: Evaluation of trace redaction views on LLM agent debugging and privacy, introducing derived tokens
+  to preserve diagnostic value while masking sensitive identifiers.
+harness_layer:
+- observation-eval
+sprs:
+- privacy
+- reliability
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses agent observability and debugging trade-offs regarding privacy-preserving
+    trace redaction with a concrete mitigation.
+status: draft

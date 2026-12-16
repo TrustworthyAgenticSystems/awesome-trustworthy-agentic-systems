@@ -1,0 +1,35 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-controlling-false-discoveries-via-auditing-scientific-agents
+type: papers
+title: Controlling False Discoveries via Auditing Scientific Agents
+url: https://arxiv.org/abs/2612.23740v1
+authors:
+- Ziang Liu
+- Ryan Ye
+- Yuan Sui
+- Lauren Hyoseo Yoon
+- Adriane Otopalik
+- Yisong Yue
+- Kristin Branson
+- Jennifer J. Sun
+venue: arXiv
+year: 2026
+summary: Introduces an agent-agnostic auditing protocol that separates exploration from reporting on withheld
+  data to control false discovery rates in scientific agents.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses evaluation, validation, and reliability of autonomous multi-step agent
+    exploration pipelines.
+status: draft
