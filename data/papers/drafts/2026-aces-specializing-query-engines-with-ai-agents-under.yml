@@ -1,0 +1,36 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-aces-specializing-query-engines-with-ai-agents-under
+type: papers
+title: 'ACES: Specializing Query Engines with AI Agents under Assumption Contracts'
+url: https://arxiv.org/abs/2612.26905v1
+authors:
+- Chenyang Zhang
+- Baotong Lu
+- Ruize Tang
+- Tianzheng Wang
+- Chen Xu
+- Qi Chen
+- Jing Liu
+venue: arXiv
+year: 2026
+summary: ACES introduces an assumptions-as-specification paradigm that translates permitted query engine
+  assumptions into machine-checkable predicates via an explicit contract, using verification and optimization
+  to prevent incorrect agent specialization.
+harness_layer:
+- intent
+sprs:
+- reliability
+- security
+open_problems:
+- intent-to-constraints
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.89
+  rationale: Directly addresses intent compilation and constraint-checking for agent-generated code, transforming
+    natural-language assumptions into formal verifiable predicates.
+status: draft

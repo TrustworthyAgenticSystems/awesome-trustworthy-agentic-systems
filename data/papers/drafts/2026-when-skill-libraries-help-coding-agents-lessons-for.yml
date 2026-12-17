@@ -1,0 +1,30 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-when-skill-libraries-help-coding-agents-lessons-for
+type: papers
+title: 'When Skill Libraries Help Coding Agents: Lessons for Practice'
+url: https://arxiv.org/abs/2612.26833v1
+authors:
+- Kishanthan Thangarajah
+- Boyuan Chen
+- Ahmed E. Hassan
+venue: arXiv
+year: 2026
+summary: We propose a three-condition diagnostic tool (routing, adherence, scope) to evaluate skill library
+  integration in coding agent workflows and guide targeted improvements.
+harness_layer:
+- coordination
+sprs:
+- reliability
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly addresses multi-agent coordination and workflow composition by providing a systems-engineering
+    diagnostic for evaluating agent skill libraries.
+status: draft
