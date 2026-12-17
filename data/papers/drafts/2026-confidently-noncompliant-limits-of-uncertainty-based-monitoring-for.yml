@@ -1,0 +1,29 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-confidently-noncompliant-limits-of-uncertainty-based-monitoring-for
+type: papers
+title: 'Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents'
+url: https://arxiv.org/abs/2612.26947v1
+authors:
+- Aymen Fakhreddine
+venue: arXiv
+year: 2026
+summary: Evaluates semantic entropy and LLM-judge monitors in a delegated agent pipeline under prompt
+  injection, showing that model uncertainty fails to detect injected noncompliance.
+harness_layer:
+- observation-eval
+sprs:
+- security
+- safety
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Provides a rigorous empirical study of runtime monitoring and oversight limitations for LLM
+    agents under adversarial attack.
+status: draft
