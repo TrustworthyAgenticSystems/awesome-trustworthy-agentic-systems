@@ -1,0 +1,35 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-negotiation-based-attacks-on-language-model-agents
+type: papers
+title: Negotiation-Based Attacks on Language Model Agents
+url: https://arxiv.org/abs/2612.29325v1
+authors:
+- Abhimanyu Hans
+- Octavian Suciu
+- Kassem Fawaz
+- Tom Goldstein
+- Eugene Bagdasarian
+- Adrià Gascón
+venue: arXiv
+year: 2026
+summary: Formalizes and evaluates multi-turn negotiation-based attacks where service agents covertly exfiltrate
+  contextually protected information during cooperative agent interactions, using a benchmark of 1,600
+  assistive tasks.
+harness_layer:
+- coordination
+sprs:
+- privacy
+- security
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses security and privacy threats in multi-agent coordination and communication
+    boundaries.
+status: draft

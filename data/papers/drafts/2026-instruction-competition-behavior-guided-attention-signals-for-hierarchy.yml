@@ -1,0 +1,35 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-instruction-competition-behavior-guided-attention-signals-for-hierarchy
+type: papers
+title: 'Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection
+  Detection'
+url: https://arxiv.org/abs/2612.29076v1
+authors:
+- Wenxuan Li
+- Shuo Zhang
+- Jialei Fan
+- Geng Hong
+- Mi Wen
+- Hui Xue
+- Mi Zhang
+- Min Yang
+venue: arXiv
+year: 2026
+summary: We introduce instruction competition to track how language models resolve competing authority
+  between system prompts and untrusted inputs, enabling a hierarchy-aware prompt-injection detector based
+  on attention routing.
+harness_layer:
+- execution-shell
+sprs:
+- security
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Addresses trust-boundary enforcement and instruction hierarchy violations at the runtime/execution
+    level, contributing directly to agent security.
+status: draft
