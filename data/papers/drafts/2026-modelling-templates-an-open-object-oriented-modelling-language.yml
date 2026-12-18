@@ -1,0 +1,29 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-modelling-templates-an-open-object-oriented-modelling-language
+type: papers
+title: 'Modelling Templates: an open, object-oriented modelling language for engineers and agents'
+url: https://arxiv.org/abs/2612.29043v1
+authors:
+- Mehdi Tarkian
+venue: arXiv
+year: 2026
+summary: Introduces Modelling Templates (.mt), an open object-oriented modelling language that compiles
+  engineering intent into verifiable, typed graphs for agent navigation and pre-execution verification.
+harness_layer:
+- intent
+sprs:
+- reliability
+- safety
+open_problems:
+- intent-to-constraints
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Direct contribution to intent compilation and constraint-based agent verification in engineering
+    domains.
+status: draft

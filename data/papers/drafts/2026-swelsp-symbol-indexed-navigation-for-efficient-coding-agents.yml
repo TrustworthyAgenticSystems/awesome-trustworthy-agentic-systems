@@ -1,0 +1,31 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-swelsp-symbol-indexed-navigation-for-efficient-coding-agents
+type: papers
+title: 'SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents'
+url: https://arxiv.org/abs/2612.29124v1
+authors:
+- Gwihwan Go
+- Yujue Wang
+- Chijin Zhou
+- Quan Zhang
+- Zhenpeng Chen
+- Yu Jiang
+venue: arXiv
+year: 2026
+summary: Symbol-indexed navigation interface connecting the Language Server Protocol directly to coding
+  agents' existing workflows via augmented bash outputs to reduce token overhead.
+harness_layer:
+- tool-interface
+sprs:
+- reliability
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Direct contribution to tool-interface design for agentic systems, improving operational efficiency
+    and reducing cost without auxiliary model dependencies.
+status: draft

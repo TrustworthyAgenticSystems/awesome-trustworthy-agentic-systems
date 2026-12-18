@@ -1,0 +1,38 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-coordinating-ai-agent-emergency-shutdowns
+type: papers
+title: Coordinating AI Agent Emergency Shutdowns
+url: https://arxiv.org/abs/2612.29291v1
+authors:
+- Leon Staufer
+- Sam Boger
+- Oskar Galeev
+- Mick Yang
+- Stephen Casper
+- Ze Shen Chin
+- Avijit Ghosh
+- Amin Oueslati
+- Jinge Wang
+- Kevin Wei
+venue: arXiv
+year: 2026
+summary: Proposes dedicated private reporting channels and an incident clearinghouse to coordinate emergency
+  shutdowns and stop rogue AI agent workflows across organizational boundaries.
+harness_layer:
+- oversight
+sprs:
+- safety
+- security
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Directly addresses governance, human oversight, and escalation infrastructure for stopping
+    harmful multi-step agent actions in real-world deployments.
+status: draft
