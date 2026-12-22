@@ -1,0 +1,44 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-cloudopsbench-evaluating-ai-agents-on-real-world-cloud
+type: papers
+title: 'CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks'
+url: https://arxiv.org/abs/2612.35297v1
+authors:
+- Quinn Burke
+- Antonio Mejia
+- Ang Chen
+- Deepak Bhaskaran
+- Yinfang Chen
+- Joey Dodds
+- Hui Guan
+- Xiaowei Li
+- Amber Liu
+- Xiang Liu
+- Jingjia Peng
+- Jayanth Srinivasa
+- Luyi Xing
+- Tianyin Xu
+- Daniel Yue Zhang
+venue: arXiv
+year: 2026
+summary: Introduces CloudOpsBench, an evaluation benchmark for AI agents on real-world cloud operations
+  tasks that grades final environment state, action safety, and verification gaps.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+- safety
+open_problems:
+- long-horizon-eval
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.95
+  rationale: Provides a rigorous systems-level benchmark evaluating agent reliability, action safety,
+    and environmental discovery in high-fidelity infrastructure emulators.
+status: draft

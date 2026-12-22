@@ -1,0 +1,30 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-when-agent-records-cannot-identify-an-origin-observational
+type: papers
+title: 'When Agent Records Cannot Identify an Origin: Observational Equivalence, Evidence Dependency and
+  Evaluative Reporting in Multi-Agent Incident Forensics'
+url: https://arxiv.org/abs/2612.35142v1
+authors:
+- Zeno Geradts
+venue: arXiv
+year: 2026
+summary: Formalizes observational equivalence, evidence dependency, and causal identifiability in multi-agent
+  incident forensics to prevent flawed likelihood ratios and ungrounded attribution.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+- security
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.91
+  rationale: Direct contribution to post-incident observability and attribution for multi-agent systems
+    with rigorous analytical modeling.
+status: draft
