@@ -1,0 +1,32 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-arguing-about-responsibility-defeasible-responsibility-attribution-in-probabilistic
+type: papers
+title: 'Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent
+  Systems with Imperfect Information'
+url: https://arxiv.org/abs/2612.37674v1
+authors:
+- Chunyan Mu
+- Muhammad Najib
+- Nir Oren
+venue: arXiv
+year: 2026
+summary: Formal framework for responsibility attribution in multi-agent systems that separates causal
+  contribution from defeasible blameworthiness using perceptual records and decentralized POMDPs.
+harness_layer:
+- foundations
+sprs:
+- safety
+- reliability
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Provides a rigorous formal foundation for observability and responsibility attribution in
+    multi-agent systems, directly addressing agent-as-system governance challenges.
+status: draft
