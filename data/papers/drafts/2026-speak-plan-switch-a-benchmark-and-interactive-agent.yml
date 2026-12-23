@@ -1,0 +1,36 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-speak-plan-switch-a-benchmark-and-interactive-agent
+type: papers
+title: 'Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent'
+url: https://arxiv.org/abs/2612.37610v1
+authors:
+- Geyi Fan
+- Yuji Wang
+- Yi Su
+- Tong Zhang
+- Shilin Ma
+- Mu Lin
+- Peilang Zou
+- Yansong Tang
+venue: arXiv
+year: 2026
+summary: We introduce SHINE, an interactive agent harness with role-specific planning and shared scene
+  memory that manages non-reset task switching and spoken intent updates for robotic execution.
+harness_layer:
+- execution-shell
+sprs:
+- reliability
+- safety
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Direct contribution to agent execution shells and long-horizon runtime control for multi-step
+    tasks under evolving user intent.
+status: draft
