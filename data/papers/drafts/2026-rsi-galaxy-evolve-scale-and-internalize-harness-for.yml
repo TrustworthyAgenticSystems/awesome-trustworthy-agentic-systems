@@ -1,0 +1,38 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-rsi-galaxy-evolve-scale-and-internalize-harness-for
+type: papers
+title: 'RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents'
+url: https://arxiv.org/abs/2612.41368v1
+authors:
+- Yingxin Li
+- Mingqiao Liu
+- Kaiyu Jiang
+- Yiyang Fan
+- Muxi Diao
+- Lele Yang
+- Chunyang Li
+- Xikai Liu
+- Xiaohui Chen
+- Bin Wen
+- Tingting Gao
+venue: arXiv
+year: 2026
+summary: Recursive self-improvement framework that evolves modular agent harnesses and distills them into
+  execution policies to improve long-horizon tool use.
+harness_layer:
+- execution-shell
+sprs:
+- reliability
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Direct contribution to agent execution-shell optimization and harness scaling for reliable
+    long-horizon tool execution.
+status: draft

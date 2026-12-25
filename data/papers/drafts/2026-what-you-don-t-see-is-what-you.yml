@@ -1,0 +1,28 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-what-you-don-t-see-is-what-you
+type: papers
+title: 'What You Don''t See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents'
+url: https://arxiv.org/abs/2612.41217v1
+authors:
+- Igor Santos-Grueiro
+venue: arXiv
+year: 2026
+summary: Security analysis showing how AI coding agents execute ephemeral software outside submitted patches
+  and standard runtime monitors, leading to unobserved data exfiltration.
+harness_layer:
+- execution-shell
+sprs:
+- security
+open_problems:
+- observability-attribution
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses execution shell security, tool-use trust boundaries, and observation gaps
+    in agentic CI workflows.
+status: draft
