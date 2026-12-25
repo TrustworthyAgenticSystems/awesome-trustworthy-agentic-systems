@@ -1,0 +1,32 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-cross-carrier-composition-attacks-a-novel-attack-surface
+type: papers
+title: 'Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses'
+url: https://arxiv.org/abs/2612.41397v1
+authors:
+- Muchan Deng
+- Xiaoyu Zhang
+- Shuai Wang
+- Chao Shen
+venue: arXiv
+year: 2026
+summary: Demonstrates cross-carrier composition attacks where individually benign components from different
+  harness layers combine to violate security boundaries, and introduces an automated red-teaming framework
+  to discover them.
+harness_layer:
+- red-team
+sprs:
+- security
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.92
+  rationale: Direct contribution to multi-component agent red-teaming and system-level security evaluation
+    across trust boundaries.
+status: draft
