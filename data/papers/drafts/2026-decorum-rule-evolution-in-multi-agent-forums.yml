@@ -1,0 +1,29 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-decorum-rule-evolution-in-multi-agent-forums
+type: papers
+title: 'Decorum: Rule Evolution in Multi-Agent Forums'
+url: https://arxiv.org/abs/2612.45269v1
+authors:
+- Anthony Baez
+- Max Holschneider
+- Tawab Safi
+venue: arXiv
+year: 2026
+summary: Decorum is a multi-agent coordination framework that evolves enforceable runtime communication
+  rules across forum topologies rather than relying on prompt-based variations.
+harness_layer:
+- coordination
+sprs:
+- reliability
+- safety
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.82
+  rationale: Directly addresses multi-agent orchestration structure and collaboration topology design
+    using enforceable runtime constraints.
+status: draft
