@@ -1,0 +1,31 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-epa-extensible-post-quantum-authorization
+type: papers
+title: 'EPA: Extensible Post-Quantum Authorization'
+url: https://arxiv.org/abs/2612.48789v1
+authors:
+- Marco A. Marques
+- Marcos A. Simplicio
+- Fatih Turkmen
+venue: arXiv
+year: 2026
+summary: Presents EPA, a cryptographic authorization scheme for multi-agent handoffs using hash-based
+  one-time signatures to maintain verifiable token lineage without central server calls.
+harness_layer:
+- permissions
+sprs:
+- security
+- privacy
+open_problems:
+- least-privilege-reasoning
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses agent authority transfer, least privilege, and trust boundaries in multi-agent
+    workflows with cryptographic implementations.
+status: draft
