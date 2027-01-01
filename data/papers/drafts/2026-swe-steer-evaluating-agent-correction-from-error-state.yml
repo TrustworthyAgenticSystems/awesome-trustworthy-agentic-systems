@@ -1,0 +1,39 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-swe-steer-evaluating-agent-correction-from-error-state
+type: papers
+title: 'SWE-Steer: Evaluating Agent Correction from Error-State Software Engineering Sessions'
+url: https://arxiv.org/abs/2612.50907v1
+authors:
+- Fang Niu
+- Leqi Zheng
+- Siyu Lin
+- Yichen Gong
+- Gan Luo
+- Xiaomeng Hu
+- Max Zhang
+- Yue Chen
+- Tong Zhang
+- Jiwei Tang
+- Songyuanyi Lu
+- Zeyu Zheng
+venue: arXiv
+year: 2026
+summary: SWE-Steer evaluates agent recovery from real deviated error states across software engineering
+  sessions, measuring unguided versus feedback-guided correction over 13,940 rollouts.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.91
+  rationale: Provides a rigorous system-level benchmark for agent recovery and correction from long-horizon
+    failure states in practical workflows.
+status: draft

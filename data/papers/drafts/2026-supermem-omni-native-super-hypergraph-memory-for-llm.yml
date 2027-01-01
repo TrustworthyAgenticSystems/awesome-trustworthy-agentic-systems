@@ -1,0 +1,32 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-supermem-omni-native-super-hypergraph-memory-for-llm
+type: papers
+title: 'SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents'
+url: https://arxiv.org/abs/2612.51000v1
+authors:
+- Haoran Luo
+- Yifan Zhu
+- Mohan Zhu
+- Kaiwen Xue
+- Fangyu Hao
+- Yu Feng
+- Luu Anh Tuan
+venue: arXiv
+year: 2026
+summary: SuperMem introduces an omni-native super-hypergraph memory architecture that jointly handles
+  multi-modal storage, cross-modal recall, and conservative updates without extra LLM calls.
+harness_layer:
+- memory
+sprs:
+- reliability
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.85
+  rationale: Direct contribution to agent memory architectures addressing multi-modal storage, recall,
+    and consolidation at the systems level.
+status: draft
