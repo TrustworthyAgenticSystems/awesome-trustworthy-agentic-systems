@@ -1,0 +1,43 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-robust-rsi-fault-repair-in-autonomous-model-training
+type: papers
+title: 'Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement'
+url: https://arxiv.org/abs/2612.50976v1
+authors:
+- Zeyi Chen
+- Enqi Cai
+- Weifan Yu
+- Zihan Ding
+- Lejun Zhang
+- Xianyang Liu
+- Zihan Guo
+- Fan Yang
+- Qian Feng
+- Guanchu Wang
+- Guang Chen
+- Weinan Zhang
+- Xia Hu
+- Shangding Gu
+venue: arXiv
+year: 2026
+summary: Introduces a benchmark of 116 training environments to evaluate whether recursive self-improvement
+  agents correct faults in inherited training pipelines, finding that performance optimization often discards
+  valid repairs.
+harness_layer:
+- observation-eval
+sprs:
+- reliability
+- safety
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.88
+  rationale: Provides a rigorous system-level evaluation benchmark for autonomous training pipelines and
+    self-improvement safety, fitting the observation-eval and long-horizon evaluation scope.
+status: draft

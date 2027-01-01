@@ -1,0 +1,37 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-can-we-catch-silent-handoff-failures-in-agent
+type: papers
+title: Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach
+url: https://arxiv.org/abs/2612.51150v1
+authors:
+- Ruiyang Huang
+- Chenxi Wang
+- Lei Wei
+- Fengrui Liu
+- Haoyu Wang
+- Junxiang Wu
+- Tinghe Zhang
+- Yifan Wu
+- Ying Li
+venue: arXiv
+year: 2026
+summary: GraphMeta uses metamorphic testing across equivalent agent handoff versions to catch silent cascade
+  errors in multi-agent teams before code generation.
+harness_layer:
+- coordination
+sprs:
+- reliability
+- safety
+open_problems:
+- long-horizon-eval
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.89
+  rationale: Directly addresses coordination-layer failure modes in multi-agent pipelines with a novel
+    metamorphic testing and verification framework.
+status: draft

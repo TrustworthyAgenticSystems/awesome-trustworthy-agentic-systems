@@ -1,0 +1,31 @@
+# Drafted by research-agent. Review before promoting.
+# To accept: move this file to data/papers/<id>.yml, set
+# status: published, and record provenance.reviewed_by.
+# To reject: delete this file.
+
+id: 2026-back-from-the-future-simulation-grounded-foresight-for
+type: papers
+title: 'Back from the Future: Simulation-Grounded Foresight for Consequential Decisions with LLM Agents'
+url: https://arxiv.org/abs/2612.50913v1
+authors:
+- Gaole He
+- Yifan Zhang
+- Tianle Ren
+- Ying Huang
+- Brian Y. Lim
+venue: arXiv
+year: 2026
+summary: Forescape introduces a pluggable decision-support layer for human-agent workflows that provides
+  simulation-grounded foresight to improve human oversight and calibration during consequential actions.
+harness_layer:
+- oversight
+sprs:
+- safety
+- reliability
+provenance:
+  added_by: agent
+  drafted_by: research-agent
+  confidence: 0.9
+  rationale: Directly addresses human oversight at scale and review cognitive load for consequential agent
+    actions with a concrete software system and empirical evaluation.
+status: draft
